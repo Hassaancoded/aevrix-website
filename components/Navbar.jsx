@@ -336,7 +336,7 @@ export default function Navbar() {
 
 
         <a 
-            href="https://lnkd.in/gt2et6mY" 
+            href="https://brandsnap-ai.vercel.app/" 
             target="_blank" 
             rel="noopener noreferrer"
             className="nav-work-item"
@@ -349,7 +349,7 @@ export default function Navbar() {
 
 
         <a 
-            href="https://lnkd.in/duFW2hqW" 
+            href="https://ai-recruitment-sigma.vercel.app/" 
             target="_blank" 
             rel="noopener noreferrer"
             className="nav-work-item"
@@ -362,7 +362,7 @@ export default function Navbar() {
 
 
         <a 
-            href="https://lnkd.in/dhe6aVT9" 
+            href="https://clientportal-zeta.vercel.app/login" 
             target="_blank" 
             rel="noopener noreferrer"
             className="nav-work-item"
