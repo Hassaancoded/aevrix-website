@@ -54,6 +54,27 @@
     /* Removed the hacky centered margin */
 }
 
+@media (max-width: 768px) {
+    .horizontal-words__bottom-text {
+        width: calc(100% - 32px);
+        max-width: 360px;
+        transform: translate(-50%, 5.5em);
+    }
+
+    .horizontal-words__bottom-text-l {
+        width: 100%;
+        max-width: 100%;
+        font-size: 1rem;
+        line-height: 1.4;
+    }
+}
+
+@media (max-width: 480px) {
+    .horizontal-words__bottom-text-l {
+        font-size: 0.9rem;
+    }
+}
+
 .horizontal-words__sticker-svg {
     width: 100%;
     position: relative;

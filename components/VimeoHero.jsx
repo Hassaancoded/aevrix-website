@@ -205,15 +205,15 @@ export default function VimeoHero() {
                         </span>
 
                         {/* "advertising" italic */}
-                        <span className="vimeo-hero__word"><em>advertising </em></span>
+                        <span className="vimeo-hero__word"><em>software </em></span>
 
                         {/* "for" */}
-                        <span className="vimeo-hero__word">for </span>
+                        <span className="vimeo-hero__word">that </span>
 
                         <div style={{ flexBasis: '100%', height: 0 }} />
 
-                        <span className="vimeo-hero__word">the </span>
-                        <span className="vimeo-hero__word">new </span>
+                        <span className="vimeo-hero__word">transforms </span>
+                        <span className="vimeo-hero__word">your </span>
 
                         {/* "mainstream" + ⑤ pink star (no spin) + oval underline */}
                         <span className="vimeo-hero__word is--relative">
@@ -232,7 +232,7 @@ export default function VimeoHero() {
                                 alt=""
                                 className="home-header__title-line-svg"
                             />
-                            <span>mainstream</span>
+                            <span>buisness </span>
                         </span>
 
                     </h1>

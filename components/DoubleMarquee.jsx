@@ -58,7 +58,7 @@ function buildMarqueeItems(isMobile) {
 }
 
 export default function DoubleMarquee() {
-    const [tracks, setTracks] = useState([[], []]);
+    const [tracks, setTracks] = useState(() => buildMarqueeItems(false));
     const [isMobile, setIsMobile] = useState(false);
 
     useEffect(() => {

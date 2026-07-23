@@ -83,6 +83,8 @@ function initCardAnimations() {
     ];
 
     const isMobile = window.matchMedia('(max-width: 768px)').matches;
+    if (isMobile) return;
+
     let leaveTimeout = null;
 
     if (!isMobile) {
@@ -156,33 +158,29 @@ function initCardAnimations() {
             });
         });
 
-        const wrapperH = window.innerHeight * 0.7 + scrollPerCard * (cards.length - 1);
+        // Pin spacing supplies the reveal distance; keep the wrapper only as tall as its visible card area.
+        const wrapperH = Math.max(window.innerHeight * 0.7, cards[0].offsetHeight);
         gsap.set(cardsWrapper, { height: wrapperH });
 
-        ScrollTrigger.create({
-            trigger: cardsWrapper,
-            start: `top ${navH}px`,
-            end: `+=${scrollPerCard * (cards.length - 1)}`,
-            pin: true,
-            pinSpacing: true,
-            id: 'mobile-cards-pin'
+        const cardRevealTimeline = gsap.timeline({
+            scrollTrigger: {
+                trigger: cardsWrapper,
+                start: `top ${navH}px`,
+                end: `+=${scrollPerCard * (cards.length - 1)}`,
+                pin: true,
+                pinSpacing: true,
+                scrub: 0.4,
+                id: 'mobile-cards-pin'
+            }
         });
 
         cards.forEach((card, i) => {
             if (i === 0) return;
-            gsap.fromTo(card,
-                { y: window.innerHeight * 1.1 },
-                {
-                    y: 0,
-                    ease: 'power3.out',
-                    scrollTrigger: {
-                        trigger: cardsWrapper,
-                        start: `top+=${(i - 1) * scrollPerCard} ${navH}px`,
-                        end: `top+=${i * scrollPerCard} ${navH}px`,
-                        scrub: 0.4
-                    }
-                }
-            );
+            cardRevealTimeline.to(card, {
+                y: 0,
+                duration: 1,
+                ease: 'power3.out'
+            }, i - 1);
         });
     }
 }

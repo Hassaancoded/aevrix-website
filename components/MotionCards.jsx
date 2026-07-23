@@ -130,10 +130,10 @@ export default function MotionCards() {
                 <h2 className="motion-card__title">
                     an agency built
                     <br />
-                    for the future.
+                  for tomorrow
                 </h2>
                 <p className="motion-card__subtitle">
-                    from TV to TikTok.
+                   screens to social.
                     {/* SVG sticker placeholder — top-right area */}
                     <span className="motion-card__sticker motion-card__sticker--top">
                         <img
@@ -165,7 +165,7 @@ export default function MotionCards() {
                     <div className="motion-card__card motion-card__card--1">
                         <div className="motion-card__card-image">
                             <img
-                                src="https://cdn.prod.website-files.com/683703490bc01e1b8c052e06/686b8e614494dac669a4099c_c310914b5a1a573b4c7499e9531f8d52_DE.avif"
+                                src="https://res.cloudinary.com/ss13nsfm/image/upload/f_auto,q_auto/Gemini_Generated_Image_h2021vh2021vh202_1_qac6ig"
                                 loading="lazy"
                                 width={1000}
                                 height={1000}
@@ -178,7 +178,7 @@ export default function MotionCards() {
                     <div className="motion-card__card motion-card__card--2">
                         <div className="motion-card__card-image">
                             <img
-                                src="https://cdn.prod.website-files.com/683703490bc01e1b8c052e06/686b8e607142a7a25157d9dd_1875b9852ca289170917f9060c95b6a4_BolpuntJapie.avif"
+                                src="https://res.cloudinary.com/ss13nsfm/image/upload/f_auto,q_auto/Gemini_Generated_Image_w9aqp6w9aqp6w9aq_abyvdo"
                                 loading="lazy"
                                 width={1000}
                                 height={1000}
@@ -191,7 +191,7 @@ export default function MotionCards() {
                     <div className="motion-card__card motion-card__card--3">
                         <div className="motion-card__card-image">
                             <img
-                                src="https://cdn.prod.website-files.com/683703490bc01e1b8c052e06/686b8e60ba19eb1109d3daa5_b1280272f47b3cd3ea25b91391935efa_RonaldoMassage.avif"
+                                src="https://res.cloudinary.com/ss13nsfm/image/upload/f_auto,q_auto/Gemini_Generated_Image_emo1m0emo1m0emo1_rxko7u"
                                 loading="lazy"
                                 width={1000}
                                 height={1000}
@@ -204,7 +204,7 @@ export default function MotionCards() {
                     <div className="motion-card__card motion-card__card--4">
                         <div className="motion-card__card-image">
                             <img
-                                src="https://cdn.prod.website-files.com/683703490bc01e1b8c052e06/686b8e607d351d1335f06e04_f1aafb2150d81c3990c906d901d2e7e4_Esprix.avif"
+                            src = "https://res.cloudinary.com/ss13nsfm/image/upload/f_auto,q_auto/Gemini_Generated_Image_3h0u023h0u023h0u_rnhvlv"
                                 loading="lazy"
                                 width={1000}
                                 height={1000}
@@ -218,13 +218,13 @@ export default function MotionCards() {
                 {/* Floating labels — positioned freely over the cards area */}
                 <div ref={containerRef} className="motion-card__floating-labels">
                     <div className="motion-card__floating-label motion-card__floating-label--pink">
-                        <p className="motion-card__floating-text">girls just wanna have fun!</p>
+                        <p className="motion-card__floating-text">Small Team. Big Vision!</p>
                     </div>
                     <div className="motion-card__floating-label motion-card__floating-label--orange">
-                        <p className="motion-card__floating-text">mainstream is not a dirty word</p>
+                        <p className="motion-card__floating-text">Independent Minds. Digital Futures.</p>
                     </div>
                     <div className="motion-card__floating-label motion-card__floating-label--red">
-                        <p className="motion-card__floating-text">arrogance = old fashioned</p>
+                        <p className="motion-card__floating-text">Less People. More Innovation.</p>
                     </div>
                 </div>
             </div>
@@ -232,10 +232,7 @@ export default function MotionCards() {
             {/* ─── Part 3: Bottom Paragraph Text ─── */}
             <div className="motion-card__footer-text">
                 <p className="motion-card__description">
-                    To reach the new generation you need to know where
-                    they are. We are a true 360° agency, working the
-                    whole spectrum from TikTok content to TVC and from influencer
-                    collabs to out of home spectaculars.
+                  To build for the next generation, you need to understand their needs. We are a full-spectrum software company, creating everything from web applications and mobile experiences to AI-powered solutions, automation systems, and scalable digital platforms.
                 </p>
             </div>
         </section>

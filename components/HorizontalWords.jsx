@@ -175,9 +175,9 @@ const HorizontalWords = () => {
 
             <div className="horizontal-words__bottom-text">
                 <div className="horizontal-words__bottom-text-l">
-                    Audiences are more scattered <em>and</em> more reachable<br />
-                    than ever. We help brands become leaders on the<br />
-                    channels of the new mainstream.
+                    The digital world is constantly expanding. <em>we</em> help brands<br />
+                    build influence across the platforms<br />
+                    defining the future.
                 </div>
             </div>
         </section>
